@@ -1,0 +1,5 @@
+{"source": "WHO ICD-10 2019", "rule_type": "chapter", "rule_content": "ICD-10 coding follows the principle of selecting the underlying disease or condition, not symptoms or complications, unless otherwise specified.", "abstart_code": []}
+{"source": "WHO ICD-10 2019", "rule_type": "dagger_asterisk", "rule_content": "Codes marked with a dagger (+) are the underlying disease, while codes marked with an asterisk (*) describe the manifestation. Both should be coded when applicable.", "abstart_code": []}
+{"source": "WHO ICD-10 2019", "rule_type": "priority", "rule_content": "When a condition is described as both infectious and chronic, classify according to the underlying aetiology where possible.", "abstart_code": []}
+{"source": "WHO ICD-10 2019", "rule_type": "supplementary", "rule_content": "Use additional codes (B95-B97) to identify infectious agents, and Z-codes for personal/family history or health status when relevant.", "abstart_code": []}
+{"source": "WHO ICD-10 2019", "rule_type": "covid19", "rule_content": "For confirmed COVID-19, use U07.1 (COVID-19, virus identified) or U07.2 (COVID-19, virus not identified) as appropriate.", "abstart_code": []}
